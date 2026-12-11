@@ -19,4 +19,7 @@ function stylize(){
 
 function moo(){
     document.getElementById("textbox").value = document.getElementById("textbox").value.toUpperCase();
+    var parts = document.getElementById("textbox").value.split(".");
+    var str = parts.join("-Moo. ");
+    document.getElementById("textbox").value = str;
 }
