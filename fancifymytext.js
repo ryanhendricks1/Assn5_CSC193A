@@ -1,3 +1,3 @@
 function embiggen(){
-    alert("Hello woorld");
+    document.getElementById("textbox").style.fontSize = "24pt";
 }
