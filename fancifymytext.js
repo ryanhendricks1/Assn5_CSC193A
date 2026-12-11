@@ -16,3 +16,7 @@ function stylize(){
         textbox.style.textDecoration = "none";
     }
 }
+
+function moo(){
+    document.getElementById("textbox").value = document.getElementById("textbox").value.toUpperCase();
+}
