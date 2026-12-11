@@ -2,17 +2,17 @@ function embiggen(){
     document.getElementById("textbox").style.fontSize = "24pt";
 }
 
-function enfancy(){
-    const textbox = document.getElementById("textbox")
-    textbox.style.fontWeight = "bold";
-    textbox.style.color = "blue";
-    textbox.style.textDecoration = "underline";
-}
 
-function enboring(){
+function stylize(){
     const textbox = document.getElementById("textbox")
-    textbox.style.fontWeight = "normal";
-    textbox.style.color = "black";
-    textbox.style.textDecoration = "none";
-
+    if(document.getElementById("fancy").checked){
+        textbox.style.fontWeight = "bold";
+        textbox.style.color = "blue";
+        textbox.style.textDecoration = "underline";
+    }
+    else{
+        textbox.style.fontWeight = "normal";
+        textbox.style.color = "black";
+        textbox.style.textDecoration = "none";
+    }
 }
